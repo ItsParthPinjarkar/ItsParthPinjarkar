@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Parth Pinjarkar, AI and ML systems engineer">
+  <style>
+    .bg { fill: #ffffff; }
+    .dot { fill: #d0d7de; }
+    .rule { stroke: #d8dee4; stroke-width: 1; }
+    .name { fill: #1f2328; font: 700 60px "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -1.5px; }
+    .mono { fill: #656d76; font: 400 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .role { fill: #1a7f37; font: 500 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .cursor { fill: #1a7f37; animation: blink 1s steps(1) infinite; }
+    .reveal { animation: grow 1.8s steps(15, end) 0.15s both; }
+    .r { opacity: 0; animation: cycle 9s infinite; }
+    .r2 { animation-delay: 3s; }
+    .r3 { animation-delay: 6s; }
+    @keyframes grow { from { width: 0; } to { width: 560px; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes cycle {
+      0%, 3% { opacity: 0; }
+      8%, 30% { opacity: 1; }
+      36%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .reveal { width: 560px; }
+      .r1 { opacity: 1; }
+    }
+  </style>
+
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle class="dot" cx="1" cy="1" r="1"/>
+    </pattern>
+    <clipPath id="reveal-clip">
+      <rect class="reveal" x="48" y="60" width="0" height="76"/>
+    </clipPath>
+  </defs>
+
+  <rect class="bg" width="960" height="240"/>
+  <rect width="960" height="240" fill="url(#dots)"/>
+
+  <text class="mono" x="48" y="36">~/whoami</text>
+  <rect class="cursor" x="120" y="23" width="8" height="15"/>
+
+  <text class="name" x="48" y="120" clip-path="url(#reveal-clip)">Parth Pinjarkar</text>
+
+  <text class="role r r1" x="48" y="168">&gt; ai &amp; ml systems engineer</text>
+  <text class="role r r2" x="48" y="168">&gt; graph rag &amp; stream intelligence</text>
+  <text class="role r r3" x="48" y="168">&gt; python · typescript · solidity</text>
+
+  <line class="rule" x1="48" y1="196" x2="912" y2="196"/>
+  <text class="mono" x="48" y="220">Pune, IN · IST (UTC+5:30) · open to engineering roles</text>
+</svg>
+
